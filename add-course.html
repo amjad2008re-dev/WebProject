@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Course Organizer - Register</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div>
+                <p class="eyebrow">Register</p>
+                <h1>Sign up for your course plan</h1>
+                <p class="subtitle">Fill in your details and choose the language courses you want.</p>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="contact-us.html">Contact</a>
+                <a href="add-course.html">Register</a>
+                <a href="my-courses.html">Selected Courses</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Student Registration Form</h2>
+            <form class="course-form">
+                <label for="fullname">My Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name">
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" placeholder="Enter your age" min="10" max="100">
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+                <label for="courses">Courses I Want</label>
+                <select id="courses" name="courses" multiple>
+                    <option>English</option>
+                    <option>Arabic</option>
+                    <option>French</option>
+                    <option>German</option>
+                    <option>Spanish</option>
+                </select>
+
+                <button type="submit" class="button">Submit Registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Personal Course Organizer</p>
+        </div>
+    </footer>
+</body>
+</html>
